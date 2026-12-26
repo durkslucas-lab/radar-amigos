@@ -1,0 +1,23 @@
+RADAR DE AMIGOS - Fabric 1.21.11   (código ainda não compilado nem testado)
+
+GERAR O .JAR (sem instalar programa de desenvolvimento)
+1. Crie uma conta no github.com e um repositório novo.
+2. Extraia este zip e envie TODO o conteúdo da pasta RadarDeAmigos para o repositório
+   (botão "uploading an existing file", arraste os arquivos e pastas).
+3. Confira se a pasta .github foi junto. Ela pode ficar oculta no computador.
+   Se não foi: "Add file > Create new file", nome .github/workflows/build.yml,
+   e cole o conteúdo desse arquivo.
+4. Abra a aba "Actions", espere o "Compilar mod" terminar e baixe "radar-de-amigos".
+   Dentro do zip baixado está o .jar.
+   Se der erro (X vermelho), copie a mensagem e me mande.
+
+INSTALAR (cada jogador E o servidor)
+- Cliente: no T-Launcher escolha Fabric 1.21.11. Coloque o .jar do mod e o Fabric API
+  (para 1.21.11) na pasta mods.
+- Servidor: precisa ser Fabric, com os mesmos dois .jar na pasta mods.
+
+USAR
+- Tecla G abre o painel (troque em Opções > Controles).
+- Clique em "Minha posição: ESCONDIDA" para ficar visível. Começa sempre escondida.
+  Só vê os outros quem também está visível.
+- "Seguir" mostra o ponto verde no topo da tela, a distância e as coordenadas.

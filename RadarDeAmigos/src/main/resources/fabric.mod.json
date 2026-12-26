@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "radaramigos",
+  "version": "1.0.0",
+  "name": "Radar de Amigos",
+  "description": "Veja os amigos que aceitaram compartilhar a posição.",
+  "icon": "assets/radaramigos/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.amigos.radar.Radar"],
+    "client": ["dev.amigos.radar.RadarClient"]
+  },
+  "depends": { "fabricloader": ">=0.17.0", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
