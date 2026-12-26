@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "radardebases",
+  "version": "1.0.0",
+  "name": "Radar de Bases",
+  "description": "Marca chunks carregados com muitos baús, shulkers e funis.",
+  "icon": "assets/radardebases/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.amigos.bases.Bases"] },
+  "depends": { "fabricloader": ">=0.17.0", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
